@@ -1,0 +1,62 @@
+@use '../tokens/colors' as c;
+
+.voting-machine {
+  border-radius: 8px;
+  padding: 24px 24px;
+  display: flex;
+  align-items: center;
+  flex-direction: row;
+  // justify-content: center;
+  align-items: stretch;
+  column-gap: 24px;
+  background-color: c.$color-frame;
+
+  .display {
+    background-color: c.$color-display;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 500px;
+
+    .display__label {
+      padding-bottom: 16px;
+      font-weight: 600;
+      text-align: center;
+    }
+
+    img {
+      border: 2px solid c.$color-black;
+      margin-left: auto;
+      margin-right: auto;
+    }
+  }
+
+  .keyboard {
+    display: flex;
+    flex-direction: column;
+    background-color: c.$color-keyboard;
+    padding: 24px;
+  }
+}
+
+.keyboard__numbers {
+  display: grid;
+  padding: 0 24px 24px 24px;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 12px;
+
+  button {
+    background-color: c.$color-black;
+    color: c.$color-white;
+  }
+}
+
+.keyboard__actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 12px;
+
+  button {
+    color: default;
+  }
+}
