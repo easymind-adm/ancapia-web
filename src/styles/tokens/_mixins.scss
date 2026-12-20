@@ -1,0 +1,5 @@
+@use 'grid' as g;
+
+@mixin bp-tablet  { @media (min-width: g.$bp-tablet)  { @content; } }
+@mixin bp-desktop { @media (min-width: g.$bp-desktop) { @content; } }
+@mixin bp-wide    { @media (min-width: g.$bp-wide)    { @content; } }

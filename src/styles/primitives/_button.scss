@@ -12,12 +12,33 @@
 
 .btn--white {
   background-color: c.$color-white;
+  box-shadow: 0 6px 0 #c8c4c4, 0 8px 15px rgba(187, 183, 183, 0.8) !important;
+  // transition: transform 0.08s ease, box-shadow 0.0s ease;
+
+  &:active {
+    box-shadow: 0 2px 0 #c8c4c4, inset 0 2px 6px rgba(187, 183, 183, 0.9) !important;
+    transform: translateY(4px);
+  }
 }
 
 .btn--fix {
   background-color: c.$color-fix;
+  box-shadow: 0 6px 0 #b86c40, 0 8px 15px rgba(159, 93, 54, 0.8) !important;
+  // transition: transform 0.08s ease, box-shadow 0.0s ease;
+
+  &:active {
+    box-shadow: 0 2px 0 #b86c40, inset 0 2px 6px rgba(159, 93, 54, 0.9) !important;
+    transform: translateY(4px);
+  }
 }
 
 .btn--confirm {
   background-color: c.$color-confirm;
+  box-shadow: 0 6px 0 #368755, 0 8px 15px rgba(47, 127, 62, 0.8) !important;
+  // transition: transform 0.08s ease, box-shadow 0.0s ease;
+
+  &:active {
+    box-shadow: 0 2px 0 #368755, inset 0 2px 6px rgba(47, 127, 62, 0.9) !important;
+    transform: translateY(4px);
+  }
 }

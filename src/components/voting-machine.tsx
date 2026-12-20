@@ -6,8 +6,8 @@ export default function VotingMachine() {
     <div className="voting-machine">
       {/* Display */}
       <div className="display">
-        <div className={'display__label'}>Teste</div>
-        <Image alt={'Img'} src={'/'} width={200} height={300} />
+        <div className={'display__label'}>Em Breve...</div>
+        <Image alt={'Img'} src={'/img/x-user.svg'} width={200} height={300} />
       </div>
 
       {/* Keyboard */}

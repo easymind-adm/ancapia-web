@@ -1,0 +1,29 @@
+@use 'spacing' as s;
+@use 'mixins' as m;
+
+$container-max:     1200px;
+$container-reading:  720px;
+$container-narrow:   680px;
+
+.container {
+  width: 100%;
+  max-width: $container-max;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left:  s.$space-3;
+  padding-right: s.$space-3;
+
+  @include m.bp-tablet {
+    padding-left:  s.$space-5;
+    padding-right: s.$space-5;
+  }
+
+  @include m.bp-desktop {
+    padding-left:  s.$space-8;
+    padding-right: s.$space-8;
+  }
+
+  &--reading {
+    max-width: $container-reading;
+  }
+}
