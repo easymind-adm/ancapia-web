@@ -4,9 +4,12 @@
 @use './tokens/colors';
 @use './tokens/spacing';
 @use './tokens/typography';
-@use '../styles/tokens/container';
-@use '../styles/tokens/grid';
-@use '../styles/tokens/mixins';
+@use './tokens/container';
+@use './tokens/grid';
+@use './tokens/mixins';
+
+// Themes
+@use './themes/light';
 
 // Primitives
 @use './primitives/containers';
@@ -15,3 +18,5 @@
 // Components
 @use './components/nav';
 @use './components/voting-machine';
+
+// Patterns

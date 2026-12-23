@@ -1,0 +1,35 @@
+@use '../tokens/colors' as c;
+
+:root {
+  // Superfícies
+  --color-bg:          #{c.$color-neutral-050};
+  --color-bg-nav:      #{c.$color-neutral-800};
+  --color-card:        #{c.$color-neutral-000};
+  --color-section-alt: #{c.$color-neutral-100};
+  --color-footer:      #{c.$color-neutral-900};
+
+  // Texto
+  --color-heading:     #{c.$color-neutral-900};
+  --color-subheading:  #{c.$color-neutral-800};
+  --color-body:        #{c.$color-neutral-700};
+  --color-auxiliary:   #{c.$color-neutral-500};
+  --color-placeholder: #{c.$color-neutral-400};
+  --color-text-muted:  var(--color-auxiliary);
+
+  // Interativos
+  --color-link:        #{c.$color-primary-200};
+  --color-cta:         #{c.$color-primary-600};
+  --color-cta-hover:   #{c.$color-primary-700};
+  --color-focus:       #{c.$color-primary-600};
+
+  // Bordas
+  --color-border:       #{c.$color-neutral-200};
+  --color-border-input: #{c.$color-neutral-300};
+  --color-nav-border:   #{c.$color-primary-400};
+
+  // Comunicação
+  --color-success: #{c.$color-success};
+  --color-warning: #{c.$color-warning};
+  --color-error:   #{c.$color-error};
+  --color-info:    #{c.$color-info};
+}

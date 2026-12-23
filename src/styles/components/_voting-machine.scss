@@ -66,11 +66,11 @@
     background-color: c.$color-black;
     color: c.$color-white;
     border: none;
-    box-shadow: 0 6px 0 #202020, 0 8px 15px rgba(0, 0, 0, 0.2);
+    box-shadow: 0 6px 0 #202020, 0 4px 6px rgba(0, 0, 0, 0.2);
     transition: transform 0.08s ease, box-shadow 0.0s ease;
 
     &:active {
-      box-shadow: 0 2px 0 #202020, inset 0 2px 6px rgba(0, 0, 0, 0.84);
+      box-shadow: 0 2px 0 #202020, inset 0 0 2px rgba(0, 0, 0, 0.84);
       transform: translateY(4px);
     }
   }
@@ -88,7 +88,7 @@
     transition: transform 0.08s ease, box-shadow 0.0s ease;
 
     &:active {
-      box-shadow: 0 2px 0 #202020, inset 0 2px 6px rgba(0, 0, 0, 0.3);
+      // box-shadow: 0 2px 0 #202020, inset 0 2px 6px rgba(0, 0, 0, 0.3);
       transform: translateY(4px);
     }
   }

@@ -1,0 +1,253 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   version="1.1"
+   id="svg3292"
+   width="430"
+   height="430"
+   viewBox="0 0 430 430"
+   sodipodi:docname="logo-ancapia.svg"
+   inkscape:version="1.0.1 (3bc2e813f5, 2020-09-07)"
+   inkscape:export-filename="C:\temp\ancapiaSociety\logo-ancapia.png"
+   inkscape:export-xdpi="97.137459"
+   inkscape:export-ydpi="97.137459">
+  <style
+     id="style4552" />
+  <metadata
+     id="metadata3298">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title />
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <defs
+     id="defs3296">
+    <inkscape:path-effect
+       effect="powerclip"
+       id="path-effect1067"
+       is_visible="true"
+       lpeversion="1"
+       inverse="true"
+       flatten="false"
+       hide_clip="false"
+       message="Use fill-rule evenodd on &lt;b&gt;fill and stroke&lt;/b&gt; dialog if no flatten result after convert clip to paths." />
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1057">
+      <g
+         id="g1065"
+         style="display:block;opacity:1;mix-blend-mode:normal"
+         transform="translate(-1.52344e-6,-1.4888047)">
+        <rect
+           style="fill:#000000;fill-opacity:1;stroke:none;stroke-opacity:1"
+           id="rect1059"
+           width="399.5806"
+           height="94.977692"
+           x="15.838724"
+           y="320.1636"
+           ry="0" />
+        <g
+           id="g1063">
+          <path
+             style="fill:#000000;fill-opacity:1;stroke:none;stroke-opacity:1"
+             d="M 415.41931,143.75365 15.838724,306.3699 v 17.38896 H 415.41931 Z"
+             id="path1061" />
+        </g>
+      </g>
+    </clipPath>
+    <filter
+       inkscape:collect="always"
+       style="color-interpolation-filters:sRGB"
+       id="filter889"
+       x="-0.00017984958"
+       width="1.0003597"
+       y="-0.00023246457"
+       height="1.0004649">
+      <feGaussianBlur
+         inkscape:collect="always"
+         stdDeviation="0.0299435"
+         id="feGaussianBlur891" />
+    </filter>
+  </defs>
+  <sodipodi:namedview
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1"
+     objecttolerance="10"
+     gridtolerance="10"
+     guidetolerance="10"
+     inkscape:pageopacity="0"
+     inkscape:pageshadow="2"
+     inkscape:window-width="1366"
+     inkscape:window-height="705"
+     id="namedview3294"
+     showgrid="false"
+     showguides="true"
+     inkscape:guide-bbox="true"
+     inkscape:zoom="1"
+     inkscape:cx="207.21057"
+     inkscape:cy="229.8991"
+     inkscape:window-x="-8"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer1"
+     inkscape:document-rotation="0">
+    <sodipodi:guide
+       position="369.44172,415.11623"
+       orientation="0,-1"
+       id="guide4542" />
+    <sodipodi:guide
+       position="15.838724,312.45999"
+       orientation="1,0"
+       id="guide4544" />
+    <sodipodi:guide
+       position="-25.008512,14.858701"
+       orientation="0,-1"
+       id="guide4546" />
+    <sodipodi:guide
+       position="415.41931,216.02737"
+       orientation="1,0"
+       id="guide4548" />
+    <sodipodi:guide
+       position="212.49899,374.73847"
+       orientation="0,-1"
+       id="guide4570" />
+    <sodipodi:guide
+       position="215.15154,372.23328"
+       orientation="1,0"
+       id="guide4572" />
+    <sodipodi:guide
+       position="220.59592,198.25446"
+       orientation="0,-1"
+       id="guide4576" />
+    <sodipodi:guide
+       position="212.10344,368.46864"
+       orientation="0,-1"
+       id="guide4578" />
+    <sodipodi:guide
+       position="66.272557,57.477373"
+       orientation="0,-1"
+       id="guide4580" />
+    <sodipodi:guide
+       position="65.751546,54.559713"
+       orientation="1,0"
+       id="guide4582" />
+    <sodipodi:guide
+       position="84.455829,72.48248"
+       orientation="0,-1"
+       id="guide4584" />
+    <sodipodi:guide
+       position="76.850363,87.010126"
+       orientation="1,0"
+       id="guide4586" />
+    <sodipodi:guide
+       position="346.26369,122.0827"
+       orientation="0,-1"
+       id="guide4588" />
+    <sodipodi:guide
+       position="348.81075,115.52507"
+       orientation="1,0"
+       id="guide4590" />
+    <sodipodi:guide
+       position="358.68415,110.21997"
+       orientation="1,0"
+       id="guide4592" />
+    <sodipodi:guide
+       position="362.29457,111.3252"
+       orientation="0,-1"
+       id="guide4594" />
+    <sodipodi:guide
+       position="219.64615,214.11164"
+       orientation="0,-1"
+       id="guide4602" />
+    <sodipodi:guide
+       position="230.9195,214.11164"
+       orientation="1,0"
+       id="guide4604" />
+    <sodipodi:guide
+       position="197.83626,212.26959"
+       orientation="1,0"
+       id="guide4606" />
+    <sodipodi:guide
+       position="214.19368,286.24635"
+       orientation="0,-1"
+       id="guide4608" />
+    <sodipodi:guide
+       position="406.13538,333.91863"
+       orientation="0,-1"
+       id="guide4621" />
+    <sodipodi:guide
+       position="-84.875,324"
+       orientation="0,-1"
+       id="guide58" />
+  </sodipodi:namedview>
+  <g
+     inkscape:groupmode="layer"
+     id="layer1"
+     inkscape:label="Fundo Black"
+     style="display:inline;opacity:1;mix-blend-mode:normal;filter:url(#filter889)">
+    <path
+       style="fill:#000000;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;fill-opacity:1"
+       d="M 415.41931,106 V 415.1413 H 15.838724 v -96.4665 z"
+       id="path893" />
+  </g>
+  <g
+     inkscape:groupmode="layer"
+     id="g918"
+     inkscape:label="Fundo Yellow"
+     style="display:inline;opacity:1;mix-blend-mode:normal">
+    <path
+       style="fill:#000000;fill-opacity:0;stroke:none;stroke-width:0.906833;stroke-opacity:1"
+       d="m 115.50567,322.38298 c 0.9951,-1.19901 18.79776,-1.36025 150.19193,-1.36025 131.89592,0 149.06303,0.15666 149.06303,1.36025 0,1.20364 -17.29254,1.36025 -150.19193,1.36025 -133.40112,0 -150.06573,-0.15207 -149.06303,-1.36025 z"
+       id="path1071" />
+    <path
+       style="fill:#000000;fill-opacity:0;stroke:none;stroke-width:0.0801535;stroke-opacity:1"
+       d="m 113.90187,323.3442 c 0.17731,-0.18736 0.91164,-0.96284 1.63184,-1.7233 l 1.30946,-1.38265 h 48.52085 48.52086 v 1.7233 1.7233 h -50.1527 -50.1527 z"
+       id="path1073" />
+    <path
+       style="fill:#ffff00;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;fill-opacity:1"
+       d="M 15.838724,318.6748 V 14.88377 H 415.41931 V 106 Z"
+       id="path887" />
+  </g>
+  <g
+     inkscape:groupmode="layer"
+     id="layer2"
+     inkscape:label="Logo 1"
+     style="display:inline;opacity:1">
+    <path
+       style="opacity:1;fill:#ffffff;stroke:#ffffff;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="M 215.15154,55.26153 358.68415,318.6748 231.32874,235.18422 H 196.78573 L 66.479616,372.52263 Z"
+       id="path4598" />
+  </g>
+  <g
+     inkscape:groupmode="layer"
+     id="layer3"
+     inkscape:label="Logo 2"
+     style="display:inline">
+    <path
+       style="fill:#000000;stroke:#000000;stroke-width:0.999396px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="M 215.15154,61.888987 348.81075,307.97723 232.16235,231.8975 H 195.1706 L 76.850363,357.51752 Z"
+       id="path4619" />
+  </g>
+  <g
+     inkscape:groupmode="layer"
+     id="layer4"
+     inkscape:label="Logo 3"
+     style="display:inline">
+    <path
+       style="display:inline;opacity:1;fill:#ffff00;stroke:#ffff00;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 230.9195,215.88836 -15.76796,-72.13471 -17.31528,72.13471 z"
+       id="path4610" />
+  </g>
+</svg>

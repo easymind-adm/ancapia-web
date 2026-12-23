@@ -1,6 +1,9 @@
+@use '../tokens/border' as b;
 
 .navigator {
   width: 100%;
+  background-color: var(--color-bg-nav);
+  border-bottom: b.$border-width-4 solid var(--color-nav-border);
   .container {
     display: flex;
     align-items: center;
@@ -10,7 +13,12 @@
 }
 
 .navigator__link {
+  color: var(--color-link);
   text-decoration: none;
   padding-left: 16px;
   padding-right: 16px;
+
+  &:hover {
+    color: var(--color-focus);
+  }
 }
